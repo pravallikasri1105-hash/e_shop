@@ -5,7 +5,7 @@ def home():
     return "welcome to shop"
 @app.route("/login")
 def login():
-    return "login coming soon"
+    return "login successfull"
 @app.route("/products")
 def products():
     return "products coming soon"
